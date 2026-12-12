@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.jpg binary
+*.png binary
+*.flac binary
+*.m4a binary
+*.mp4 binary
+*.npy binary
+*.glsl linguist-language=GLSL
+*.frag linguist-language=GLSL
+*.vert linguist-language=GLSL

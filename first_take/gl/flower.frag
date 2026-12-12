@@ -1,0 +1,104 @@
+in vec3 P,N,tangent;
+in vec2 position;
+flat in float id;
+layout(location=0) out vec4 radiance;
+layout(location=1) out vec4 material;
+uniform int kind;
+float windowBar(float x,float w,float blur){return 1.-s(w-blur,w+blur,abs(x));}
+// The virtual studio has two long strip lights, a window and a sunrise.
+vec3 studio(vec3 r,float b){
+    vec3 c=vec3(.011,.019,.024)+.019*ice*sq(.5+.5*r.z);
+    float y=r.z;
+    float x=dot(r,rightV),z=dot(r,front);
+    float k=y+.34*x+.1*sin(z*3.+T*.48);
+    float m=x-.56*y+.2*z+.12*cos(T*.71);
+    float g=y+.26*x-.23*z;
+    c+=mix(vec3(.35,.66,.9),vec3(1.04,.89,.72),day)*(.041+.14*day)*s(-.47,.58,y);
+    c+=mix(vec3(.15,.48,.73),vec3(.8,.78,.9),day)*(.14+.42*day)*gauss((g+.15)*4.);
+    c+=mix(warm,vec3(1.,.65,.33),day)*(.12+.63*day)*gauss((y-.02)*10.);
+    c+=vec3(.87,.95,1.)*(3.6*windowBar(k-.54,.042,.012+b)+11.*gauss((k-.462)/(b+.009)))*s(-.7,.38,-x);
+    c+=vec3(.35,.69,1.1)*2.1*windowBar(m+.35,.098,.065+b)*s(-.05,.7,y);
+    c+=vec3(1.,.71,.49)*5.8*windowBar(m-.72,.039,.027+b)*s(-.8,.03,z);
+    c+=vec3(1.,.87,.69)*7.*gauss((g+.42)/(.013+b))*s(.12,.61,x);
+    c+=vec3(.79,.83,1.)*2.4*windowBar(y+.61,.07,.04+b)*s(-.87,.23,x);
+    float solar=length(r-sunPos());
+    c+=vec3(1.,.62,.25)*(.14+day)*(1.45*gauss(solar*2.28)+24.*gauss(solar*11.));
+    return c;
+}
+void main(){
+    if(layer==1 && gl_FragCoord.z<=texelFetch(prevZ,ivec2(gl_FragCoord.xy),0).r+.000006)discard;
+    vec3 viewEye=eye*vec3(1.,1.,mirror==1?-1.:1.);
+    vec3 V=normalize(viewEye-P);
+    float u=position.x,v=position.y;
+    vec3 n=normalize(N);
+    if(dot(n,V)<0.)n=-n;
+    vec3 t=normalize(tangent),B=normalize(cross(n,t));
+    float z=1./gl_FragCoord.w;
+    if(kind==1){
+        vec3 r=reflect(-V,n);
+        float a=step(.798,u);
+        vec3 reflection=studio(r,.024);
+        float fire=.5+.5*sin(id*32.+2.6*T);
+        float arm=pow(fire,7.)*(.68+1.2*gauss((T-42.)*.53));
+        vec3 c=(.245+a*.25)*reflection*honey+vec3(1.,.46,.066)*(.07+arm*1.32+.39*a);
+        c+=a*vec3(1.,.74,.29)*(.25+arm*4.9)*max(0.,dot(n,normalize(vec3(1.,-.4,.8))));
+        radiance=vec4(c,coc(z));
+        material=vec4(0.,0.,1.,0.);
+        return;
+    }
+    float q=v+.028*sin(u*6.5+v*5.6+id)+.014*sin(v*12.+7.2*u+id+T*.43);
+    float wav=sin(12.*u+id+v*2.+T*.4);
+    float flutes=q*62.8+wav;
+    float fd=length(vec2(dFdx(q),dFdy(q)));
+    float groove=(.017*cos(flutes)+.005*sin(q*166.+u*13.))*(1.-s(.006,.055,fd));
+    float edge=min((1.-abs(v))*max(.01,sin(PI*u)),min(u,1.-u)*3.);
+    float lip=1.-s(.0,.046,edge);
+    float line=1.-s(.001,.008+min(.01,fd),edge);
+    float ee=sin(23.*u+id+v*6.);
+    float ripple=.004*sin(u*40.+v*19.+T*.36+id);
+    n=normalize(n+B*(groove+sign(v)*lip*lip*(.33+.13*ee))+t*(ripple+lip*.07));
+    float nv=abs(dot(n,V));
+    float fres=.058+.942*pow(1.-sat(nv),4.5);
+    vec3 R=reflect(-V,n);
+    vec3 refr=refract(-V,n,.69);
+    float blur=.002+min(.042,fd*.54);
+    vec3 env=studio(R,blur);
+    vec3 R2=reflect(refr,normalize(-n+.21*B*sin(9.*q+u*5.+T*.2)+.08*t*wav));
+    vec3 col2=studio(R2,blur+.013);
+    vec3 prism=spectral(5.1*R.z+2.*q+5.*nv+.36*T+id*.66);
+    vec3 glass=mix(vec3(.19,.43,.61),vec3(.69,.82,.86),day);
+    vec3 lum=env*(.43+.92*prism)*(.79*fres+.063)+col2*(.021+.076*fres);
+    float caustic=abs(dot(refr,B)*.55+sin(u*6.+id*.46+v*3.+T*.45)*.27+.43*v);
+    float e2=abs(R.z+.39*R.x-.17*sin(6.*P.y+P.x+T*.63));
+    float streak=pow(sat(1.-e2),36.);
+    float edgeglint=gauss(caustic*26.)+streak;
+    vec3 tint=mix(vec3(.24,.71,.87),vec3(.98,.56,.26),.5+.5*sin(id*21.3+q*1.9+T*.32));
+    lum+=glass*(.004+.11*sq(1.-nv)+.015*day)+tint*(edgeglint*.14+.033*gauss(caustic*4.));
+    lum+=prism*.051*gauss((e2-.1)*7.);
+    // Deep amber light is scattered at the common base of the eleven petals.
+    float heat=exp(-4.7*u)*(1.3+2.2*gauss((T-42.)*.47));
+    lum+=honey*heat*(.066+.43*sq(sin(q*11.+wav))+.221*env);
+    float vein=pow(.5+.5*sin(flutes),16.)*(1.-s(.002,.023,fd));
+    float small=pow(.5+.5*cos(q*393.+6.*u),12.)*(1.-s(.0005,.008,fd));
+    float fine=gauss((q-.038*sin(id+u*3.))*110.);
+    float ca=gauss((u-.4-.31*sin(v*3.+id+T*.56))*20.);
+    lum+=(.31*ice+.44*warm+heat*honey)*(.075*small+.134*vein+.24*fine)*(.31+3.*edgeglint+ca);
+    float glitter=pow(hash12(floor(vec2(423.*u,300.*q))),32.);
+    lum+=glitter*(.08+.98*ca+1.4*streak)*warm*(1.-s(.003,.013,fd));
+    lum+=mix(ice,warm,.5+.5*wav)*((.56+env*.39+4.*edgeglint)*line+lip*(.078+.4*streak));
+    lum*=.43+.38*s(.1,.7,u);
+    lum+=honey*gauss((abs(v)-.975)*90.)*1.1*pow(.5+.5*sin(T*.91+id+7.*u),6.);
+    vec2 ndir=vec2(dot(n,rightV),dot(n,upV));
+    float transmission=clamp(.51-.47*fres-.17*lip-.17*day-.19*heat,.09,.78);
+    vec2 bend=ndir*(.016+.047*lip+.014*sq(sin(q*6.+u*3.)))*(.6+.4*nv)*vec2(size.y/size.x,1.)/max(.5,z*.55);
+    float strum=T-30.035-.497*mod(7.*id+4.,11.);
+    float tail=s(0.,.18,strum)*exp(-1.4*max(0.,strum));
+    float str=gauss((u-strum*1.23)*12.)*s(-.1,.05,strum);
+    float awaken=gauss((T-41.65-u*1.95-.35*sin(id*2.4))*1.31);
+    float veinLight=gauss(8.*v)+vein*.44+.33*lip;
+    lum+=honey*(tail*.86+str*.58)*(.09+.93*veinLight);
+    lum+=(honey*.58+warm*.39)*awaken*(.07+veinLight*.65+edgeglint*.75);
+    lum+=mix(vec3(.35,.62,1.),warm,s(.0,.8,u))*.035*s(24.,26.,T)*(1.-s(27.,30.,T))*(.19+3.6*abs(ee))*small;
+    radiance=vec4(min(vec3(30.),lum),coc(z));
+    material=vec4(bend,1.-transmission,0.);
+}

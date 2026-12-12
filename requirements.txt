@@ -1,0 +1,8 @@
+moderngl==5.13.0
+glcontext==3.2.0
+numpy==2.4.1
+Pillow==12.2.0
+scipy==1.17.1
+soundfile==0.14.0
+opencv-python==5.0.0.93
+requests==2.32.5

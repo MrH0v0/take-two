@@ -1,0 +1,413 @@
+[
+  {
+    "plate": "a1",
+    "file": "files/a1.jpg",
+    "page": "https://openai.com/index/dall-e-2/",
+    "public_media": "https://images.ctfassets.net/kftzwdyauwt9/c3ca91b1-f41d-4ba0-94bfc8467477/8915c04c0dcc2a28bb8fddbda20fb049/dall-e-api-now-available-in-public-beta.jpg",
+    "prepared_frame_sha256": "983c0bc397825e0d046bd6ec5f87ee338f1f867816e7c6d7a0dff06f9ad6e837"
+  },
+  {
+    "plate": "a10",
+    "file": "files/a10.jpg",
+    "page": "https://openai.com/index/dall-e-2/",
+    "public_media": "https://images.ctfassets.net/kftzwdyauwt9/3qYPvVTQPwuVZ17QJ5NuFN/fc536dca7e9eed533b15ff887a263ac2/Anastronautridingahorseinaphotorealisticstyle2.jpg",
+    "prepared_frame_sha256": "2a99376ecb13212e116a7a78b7a1858182242954c6138ce9fd9ebe085e7a9816"
+  },
+  {
+    "plate": "a11",
+    "file": "files/a11.jpg",
+    "page": "https://openai.com/index/dall-e-2/",
+    "public_media": "https://images.ctfassets.net/kftzwdyauwt9/3CBAlHk4Yb43cBeXOpm2YY/cfa09b0ab810dd3a0f01f1e2c488b4cc/Anastronautridingahorseinaphotorealisticstyle4.jpeg",
+    "prepared_frame_sha256": "5fd9aca12780f8953352254d37afe711398a4244217398e94471479d35239d95"
+  },
+  {
+    "plate": "a12",
+    "file": "files/a12.jpg",
+    "page": "https://openai.com/index/dall-e-2/",
+    "public_media": "https://images.ctfassets.net/kftzwdyauwt9/6Hpmny9K2Z8Xxget5bmlWa/66634b4c69faef5600e5ea48f499ba5e/Anastronautridingahorseinaphotorealisticstyle6.jpg",
+    "prepared_frame_sha256": "46ee74a55b2cbe02e03b040959ced5213a69c6c87a1112f5f78536c35420f2ac"
+  },
+  {
+    "plate": "a13",
+    "file": "files/a13.jpg",
+    "page": "https://openai.com/index/dall-e-2/",
+    "public_media": "https://images.ctfassets.net/kftzwdyauwt9/5VVBxDWhs6Cp6REifYnloS/81c02b5d73db5dc85365e15feb3b58e4/Anastronautridingahorseinaphotorealisticstyle9.jpg",
+    "prepared_frame_sha256": "ed2c5124cf52bb9850d160d1f51ba38e2779cdc90d559ff6d19c95258f693465"
+  },
+  {
+    "plate": "a2",
+    "file": "files/a2.jpg",
+    "page": "https://openai.com/index/dall-e-2/",
+    "public_media": "https://images.ctfassets.net/kftzwdyauwt9/6aec296d-b9b9-4f4e-7474275e332a/021bff8255f165d2eb6c8f73177f8a8c/dall-e-2-extending-creativity.jpg",
+    "prepared_frame_sha256": "9895769b41a054dcf4e63ec2904379ade683fd5bf74a44cee5060888138b1cd8"
+  },
+  {
+    "plate": "a3",
+    "file": "files/a3.jpg",
+    "page": "https://openai.com/index/dall-e-2/",
+    "public_media": "https://images.ctfassets.net/kftzwdyauwt9/5f1ce4c2-c06b-4d4d-df540272db51/0bb07e84bd14de7dd1ee72ce5faf92d1/dall-e-now-available-without-waitlist.jpg",
+    "prepared_frame_sha256": "02c083f6b76137e0450d10ddfb55dc1690d03b69f62d2189a25020e67b8f8900"
+  },
+  {
+    "plate": "a5",
+    "file": "files/a5.jpg",
+    "page": "https://openai.com/index/dall-e-2/",
+    "public_media": "https://images.ctfassets.net/kftzwdyauwt9/281lWVRPJ4Mjq3Dy31Bkl/54b2d1d01f466b132a12fa9a9546e4a9/fox-dall-e-2.avif",
+    "prepared_frame_sha256": "288a2435226b6590a267b202de98bec6f8f4d09241091cd249a33cf08fd36616"
+  },
+  {
+    "plate": "a9",
+    "file": "files/a9.jpg",
+    "page": "https://openai.com/index/dall-e-2/",
+    "public_media": "https://images.ctfassets.net/kftzwdyauwt9/5GOIjwbUjLZHoGhX6q5oQg/d2984681d2a9466b71b7ca7632a8481c/Anastronautridingahorseinaphotorealisticstyle0.jpg",
+    "prepared_frame_sha256": "2cf09460a8828ead7ec022b6d789d586ba2c2bfa55ced19f06ac46fd7e4c926a"
+  },
+  {
+    "plate": "b0",
+    "file": "files/b0.jpg",
+    "page": "https://openai.com/index/better-language-models/",
+    "public_media": "https://images.ctfassets.net/kftzwdyauwt9/8df9d1ca-5128-41d0-81527fd4752f/488482a9bebc41f8d72e1d0d423a5891/better-language-models.jpg",
+    "prepared_frame_sha256": "2e70ef8c7d44b971052006831298c942ea7a502994def2fbdb68c64d4cce88b1"
+  },
+  {
+    "plate": "c0",
+    "file": "files/c0.jpg",
+    "page": "https://openai.com/index/chatgpt/",
+    "public_media": "https://images.ctfassets.net/kftzwdyauwt9/7f6c5b76-875f-455d-ebb8813e1022/c16e0d3c81f4b9bcc9d9c65ed69b203d/chatgpt-og.jpg",
+    "prepared_frame_sha256": "83159f3f93c4a270cf38e5a83742d9ee49317baf45a64055efd97411aa265462"
+  },
+  {
+    "plate": "d0",
+    "file": "files/d0.jpg",
+    "page": "https://openai.com/index/introducing-the-codex-app/",
+    "public_media": "https://images.ctfassets.net/kftzwdyauwt9/7E1L5KrvfinYdmBBNDPhf5/710a8a46258bafe8fe2d26f31ff242c0/Codex_Landing_Page_SEO.png",
+    "prepared_frame_sha256": "a807ee7be6fa6056cab96413adddad63e16a9ebe6ebf9133f5287bc0d0d4bfa2"
+  },
+  {
+    "plate": "e11",
+    "file": "files/e11.jpg",
+    "page": "https://openai.com/index/dall-e/",
+    "public_media": "https://cdn.openai.com/dall-e/v2/samples/three_d_views/YSBjYXB5YmFyYSBtYWRlIG9mIHZveGVscyBzaXR0aW5nIGluIGEgZmllbGQ=_6.png",
+    "prepared_frame_sha256": "0e6aa336914ff3eca38b347ba5e31d8e66b25aae8180920a58c6973034bb84fe"
+  },
+  {
+    "plate": "e16",
+    "file": "files/e16.jpg",
+    "page": "https://openai.com/index/dall-e/",
+    "public_media": "https://cdn.openai.com/dall-e/v2/samples/location_and_setting/YSBwYWludGluZyBvZiBhIGNhcHliYXJhIHNpdHRpbmcgaW4gYSBmaWVsZCBhdCBzdW5yaXNl_1.png",
+    "prepared_frame_sha256": "0cef27e9f8e42307c293aa06901afeeb1c5a503d32fc879eeea53a8292c0b14e"
+  },
+  {
+    "plate": "e27",
+    "file": "files/e27.jpg",
+    "page": "https://openai.com/index/dall-e/",
+    "public_media": "https://cdn.openai.com/dall-e/v2/samples/animal_concept_transfer/YSBzbmFpbCBtYWRlIG9mIGhhcnAuIGEgc25haWwgd2l0aCB0aGUgdGV4dHVyZSBvZiBhIGhhcnAu_13.png",
+    "prepared_frame_sha256": "af03acf9171dab9adbbc5fe1d58d001beb1710d595a27269dece62eb9a758b5c"
+  },
+  {
+    "plate": "e28",
+    "file": "files/e28.jpg",
+    "page": "https://openai.com/index/dall-e/",
+    "public_media": "https://cdn.openai.com/dall-e/v2/samples/product_design/YW4gYXJtY2hhaXIgaW4gdGhlIHNoYXBlIG9mIGFuIGF2b2NhZG8uIGFuIGFybWNoYWlyIGltaXRhdGluZyBhbiBhdm9jYWRvLg==_4.png",
+    "prepared_frame_sha256": "db15acdd96ccf73ba1f7c2d8daa57fa2e2512f82f80b1ebe5d3460fcc6d797be"
+  },
+  {
+    "plate": "e37",
+    "file": "files/e37.jpg",
+    "page": "https://openai.com/index/dall-e/",
+    "public_media": "https://cdn.openai.com/dall-e/v2/samples/landmarks/2116608761_11.png",
+    "prepared_frame_sha256": "f2d83aa3cad54171f48bebc1057438a539882af7ddb54775128ac30995d0824e"
+  },
+  {
+    "plate": "f1",
+    "file": "files/f1.jpg",
+    "page": "https://openai.com/index/dall-e-3/",
+    "public_media": "https://images.ctfassets.net/kftzwdyauwt9/Nw3a33C8bfO7VJMCTNgSz/3633c190fd7309970a9ac85d7c7d3989/avocado-square.jpg",
+    "prepared_frame_sha256": "808c2b0fbf352d1a9f7b9a533d95c1081f2618d2e5d68655511c270a6da2b4c9"
+  },
+  {
+    "plate": "f16",
+    "file": "files/f16.jpg",
+    "page": "https://openai.com/index/dall-e-3/",
+    "public_media": "https://images.ctfassets.net/kftzwdyauwt9/5JZsznv2kZBJhcntpSLEL9/fbe72de7edaceb8a44176170312ccf2a/picnic-cherry-tree.jpeg",
+    "prepared_frame_sha256": "3e8ee04235271e2ba52ecaa1c2c3559ca1ffc33b4efb1c806a2ea8d81ef90760"
+  },
+  {
+    "plate": "f2",
+    "file": "files/f2.jpg",
+    "page": "https://openai.com/index/dall-e-3/",
+    "public_media": "https://images.ctfassets.net/kftzwdyauwt9/4tsscEEHQNwQVD9f8asJHd/cc4800290751be1bc6de29be6157d361/leaf.jpg",
+    "prepared_frame_sha256": "0ce3223f7fc60be6c4d439a41584e0db809f37c3a5914b06c00c43dcfe61add3"
+  },
+  {
+    "plate": "f23",
+    "file": "files/f23.jpg",
+    "page": "https://openai.com/index/dall-e-3/",
+    "public_media": "https://images.ctfassets.net/kftzwdyauwt9/01aAw7ejHa44TAh2D6c9le/34c9a4551306e586b5dd261505a3dd99/tiger.png",
+    "prepared_frame_sha256": "38468d5461cd73784d31c5b614d92bfac1270c9e0036746dfde21afad830ff95"
+  },
+  {
+    "plate": "f24",
+    "file": "files/f24.jpg",
+    "page": "https://openai.com/index/dall-e-3/",
+    "public_media": "https://images.ctfassets.net/kftzwdyauwt9/7EhlZGpj8SwCEJ9mBeBKgd/cd771d25046c25cbdea983906eef2bf0/ocean.jpg",
+    "prepared_frame_sha256": "3deb3125bc82cf28a1755096756a61aaeb41fe4bbf6e963b82df41140f9925b3"
+  },
+  {
+    "plate": "f29",
+    "file": "files/f29.jpg",
+    "page": "https://openai.com/index/dall-e-3/",
+    "public_media": "https://images.ctfassets.net/kftzwdyauwt9/3W9W1LwEgcA8WqDcqVRfiT/b097e4bbae52975bc6896543d027c2c1/coffee.png",
+    "prepared_frame_sha256": "5fa606d122ae12c7aef64e62c5ae3e3c0462e1e5081b475f0cddcce78e6cb443"
+  },
+  {
+    "plate": "f3",
+    "file": "files/f3.jpg",
+    "page": "https://openai.com/index/dall-e-3/",
+    "public_media": "https://images.ctfassets.net/kftzwdyauwt9/5VM2FGA3XSIeTCRgsTDRvV/8fa8e89bf8cb5576218d383d0538d6d7/blackbackdrop-square.jpg",
+    "prepared_frame_sha256": "3dbd23ede2c8c1fb9dabd420defced93762ce4eca79284dc3ae63afbb380a77a"
+  },
+  {
+    "plate": "f33",
+    "file": "files/f33.jpg",
+    "page": "https://openai.com/index/dall-e-3/",
+    "public_media": "https://images.ctfassets.net/kftzwdyauwt9/4vhVDejE57zlBeLACM1ya5/d009c8aee6541b9f9dfae78a2b7c05d7/crab.png",
+    "prepared_frame_sha256": "f4dd40091c39db84c1cf8b3ad13ff58af631741b18772c390ffc943a7a9f5c15"
+  },
+  {
+    "plate": "f38",
+    "file": "files/f38.jpg",
+    "page": "https://openai.com/index/dall-e-3/",
+    "public_media": "https://images.ctfassets.net/kftzwdyauwt9/3HB30QD0ayEqaePzrTDrZl/f914f72f803d2426f55deaa82048978e/botanical.png",
+    "prepared_frame_sha256": "a2d560ca3ebba333ea74a7b24b744121b7fc4fabcd2b289648d221df3334d989"
+  },
+  {
+    "plate": "f4",
+    "file": "files/f4.jpg",
+    "page": "https://openai.com/index/dall-e-3/",
+    "public_media": "https://images.ctfassets.net/kftzwdyauwt9/7mS9WrS78h8D8wJmEY7xGw/107fe1065e3515a2bb9ba47b9927169f/lychee.jpg",
+    "prepared_frame_sha256": "92af8c9db3e5c9a475fc6fde28b61be6b80caa24497e7c79199e00c48c263353"
+  },
+  {
+    "plate": "f40",
+    "file": "files/f40.jpg",
+    "page": "https://openai.com/index/dall-e-3/",
+    "public_media": "https://images.ctfassets.net/kftzwdyauwt9/zhG2ogG4dS14YXjWCkHGc/6d7a9a65e9b1748f76cb26a410d3dd8f/shipwreck.png",
+    "prepared_frame_sha256": "a3a13ba76234ca1f1dc252adf3fafee6f5a6f0a5c1343c327df0a480b5553a82"
+  },
+  {
+    "plate": "f42",
+    "file": "files/f42.jpg",
+    "page": "https://openai.com/index/dall-e-3/",
+    "public_media": "https://images.ctfassets.net/kftzwdyauwt9/E0eOI5s1v2fw2TLW4ayiA/782241048f356d65e608b6d51a22672f/coffeeshop.jpg",
+    "prepared_frame_sha256": "171af058410a5575e23107180b8e2ecb292c027cd7a7ec0f8842771179f790cc"
+  },
+  {
+    "plate": "f5",
+    "file": "files/f5.jpg",
+    "page": "https://openai.com/index/dall-e-3/",
+    "public_media": "https://images.ctfassets.net/kftzwdyauwt9/As8KNbCDwnOSNYCPHRPOR/f7c9d27b1e94e8bf11ce852c3c010773/piano.png",
+    "prepared_frame_sha256": "e3f0e473a18dd5cd765a10703766d780cdba18ee90e4d0e6c615ca0cfe7df93d"
+  },
+  {
+    "plate": "g0",
+    "file": "files/g0.jpg",
+    "page": "https://openai.com/index/gpt-4-research/",
+    "public_media": "https://images.ctfassets.net/kftzwdyauwt9/243b509f-9d19-438e-4692c3b389a2/21ae8969e83c14dc33d559d77ce6bc46/image-21.webp",
+    "prepared_frame_sha256": "2b818c3d5efb22e4144170d584692ecee1f2bf5fd4842cef5fdae83d6b371547"
+  },
+  {
+    "plate": "h0",
+    "file": "files/h0.jpg",
+    "page": "https://openai.com/brand/",
+    "public_media": "https://images.ctfassets.net/kftzwdyauwt9/7Ijfj9f3GIu2ecoV6J7nTz/9f497923e82a02dfaea54eaca945f0e1/OpenAI_Thumbnail__1_.png",
+    "prepared_frame_sha256": "88545f3f8c01ab6c7ff9ea6dd320644dde9f05855248a0936fe2e5dc980ca14f"
+  },
+  {
+    "plate": "i0",
+    "file": "files/i0.jpg",
+    "page": "https://openai.com/index/introducing-openai/",
+    "public_media": "https://images.ctfassets.net/kftzwdyauwt9/f50c5b2c-8838-4905-7e24fd3f5db0/0e1903326a0e4e5e937dc1f39f6adb6a/introducing-openai.png",
+    "prepared_frame_sha256": "fcff184e133d80b15a2545cb60fe3dde0c57d6751febb904900ab1f340e3710b"
+  },
+  {
+    "plate": "k0",
+    "file": "files/k0.jpg",
+    "page": "https://openai.com/gpt-4/",
+    "public_media": "https://images.ctfassets.net/kftzwdyauwt9/b10b0822-5e3d-4161-764d70aa7a3f/964c487d487585ddff817807b2c63e0d/GPT-4_16.9.png",
+    "prepared_frame_sha256": "d27140c770cc015b31141c732d9c0057ca2215f2ee26d6499fcbf45b1008dc4c"
+  },
+  {
+    "plate": "l1",
+    "file": "files/l1.jpg",
+    "page": "https://openai.com/index/learning-dexterity/",
+    "public_media": "https://images.ctfassets.net/kftzwdyauwt9/a7b8ffc6-71ea-43ef-2f7165b499d8/d5103aff11fd3f1d794e5f9b3adcf162/195A4726-21.jpg",
+    "prepared_frame_sha256": "2f30281c1f3eedaff720b8a4061f2be56f2706d0255998c21626e627ea06df4c"
+  },
+  {
+    "plate": "l3",
+    "file": "files/l3.jpg",
+    "page": "https://openai.com/index/learning-dexterity/",
+    "public_media": "https://images.ctfassets.net/kftzwdyauwt9/cf5edb0d-504a-418c-94ae6ca533f5/aff1102fbe5973a3fec0261f2105257d/simulated-camera-grid.png",
+    "prepared_frame_sha256": "3fcb88f8d29115e51cc521b59dad123ec248ee36c708af65e1ea8bda2c85fe41"
+  },
+  {
+    "plate": "l5",
+    "file": "files/l5.jpg",
+    "page": "https://openai.com/index/learning-dexterity/",
+    "public_media": "https://images.ctfassets.net/kftzwdyauwt9/d13748f5-7e10-4efa-a4b61ed74df4/c7f01b56357d7e3fb0436e6ce634a845/001cageoverview_raw.jpg",
+    "prepared_frame_sha256": "9ad332d00034c4c7edbff6bb81c40a90b5b0afe21a7b306e34b51c6173fb29e3"
+  },
+  {
+    "plate": "m0",
+    "file": "files/m0.jpg",
+    "page": "https://openai.com/index/video-generation-models-as-world-simulators/",
+    "public_media": "https://images.ctfassets.net/kftzwdyauwt9/28bcbcb2-563a-432b-df938802863b/5fff5e2602331f7682792f5f541c75f9/young-tiger.jpg",
+    "prepared_frame_sha256": "15784c402a16d329187df35831ea87c8bcb4c1bfbb6a892fb99cb8f13da262f8"
+  },
+  {
+    "plate": "o0",
+    "file": "files/o0.jpg",
+    "page": "https://openai.com/index/hello-gpt-4o/",
+    "public_media": "https://images.ctfassets.net/kftzwdyauwt9/4hxowKfhJ6Q3bVMqGsosjS/97103375a2334386e2f2e66bc648664a/GPT-4o.png",
+    "prepared_frame_sha256": "cc5634203afa1eb63ee746a9cf5a2d65839779b1ccc7e64a7bf246aaa31f1f33"
+  },
+  {
+    "plate": "o1",
+    "file": "files/o1.jpg",
+    "page": "https://openai.com/index/hello-gpt-4o/",
+    "public_media": "https://cdn.openai.com/hello-gpt-4o/robot-writers-block-01.jpg",
+    "prepared_frame_sha256": "7c83abaf199b543e259469513612068a06b449c8c80837d9a0b92baeb57cc1f9"
+  },
+  {
+    "plate": "p0",
+    "file": "files/p0.jpg",
+    "page": "https://openai.com/index/openai-api/",
+    "public_media": "https://images.ctfassets.net/kftzwdyauwt9/dc934ef7-f0cb-4f5f-c0cf6c342e85/a3f2f3cf338befa003536167cc3a492d/OpenAI_APIOpenAI_API.png",
+    "prepared_frame_sha256": "2cbf05cb78ba7e83d7dec06547c4e639349cd9763d722004f3e3a084f535ac0a"
+  },
+  {
+    "plate": "r0",
+    "file": "files/r0.jpg",
+    "page": "https://openai.com/index/solving-rubiks-cube/",
+    "public_media": "https://images.ctfassets.net/kftzwdyauwt9/9267c72e-6cc1-42f6-d23abb5fa261/3bb199192cd8749d8adc83a71751833c/solving-rubiks-cube.jpg",
+    "prepared_frame_sha256": "7ed6dbe85123586f7ae9c7d712d26ca28d13d5544643b2e1394d9af71e3b633b"
+  },
+  {
+    "plate": "r2",
+    "file": "files/r2.jpg",
+    "page": "https://openai.com/index/solving-rubiks-cube/",
+    "public_media": "https://images.ctfassets.net/kftzwdyauwt9/d28a707a-a3b5-4325-fe750345c31c/6012421de5b956e985952f1239243fc8/openai-robotics-rubiks-prototypes.jpg",
+    "prepared_frame_sha256": "a32526c2a8e22c44922a96f7247b5393bae43a039a8c24e8b6f8023689d7d39c"
+  },
+  {
+    "plate": "s12",
+    "file": "files/s12.jpg",
+    "page": "https://openai.com/index/sora/",
+    "public_media": "https://cdn.openai.com/sora/videos/closeup-of-womans-eye.mp4",
+    "prepared_frame_sha256": "40dc12d481a972d7dc0fd99b8305b330220d9135afe2a1c0f48f1f1620d55ae4"
+  },
+  {
+    "plate": "s2",
+    "file": "files/s2.jpg",
+    "page": "https://openai.com/index/sora/",
+    "public_media": "https://cdn.openai.com/sora/videos/wooly-mammoth.mp4",
+    "prepared_frame_sha256": "ab3e3b4bd1f426ff0a5a82bc1614642a123f47be3354fc45968637115e3839b0",
+    "sequence": "assets/s2-sequence.jpg",
+    "sequence_sha256": "ab8a19886e97da6ba91dc1f92a7e185633493303bbc90193a256747200a93df3",
+    "frames": 96,
+    "frame_rate": 24
+  },
+  {
+    "plate": "s20",
+    "file": "files/s20.jpg",
+    "page": "https://openai.com/index/sora/",
+    "public_media": "https://cdn.openai.com/sora/videos/amalfi-coast.mp4",
+    "prepared_frame_sha256": "3cbb1e5211db725b70895274669559c935c24f13ed06f490e7b53a5d1ffda7d2"
+  },
+  {
+    "plate": "s22",
+    "file": "files/s22.jpg",
+    "page": "https://openai.com/index/sora/",
+    "public_media": "https://cdn.openai.com/sora/videos/paper-airplanes.mp4",
+    "prepared_frame_sha256": "7eeede98c38e96bff68eac17dbeebb68fa8916aaf802ec946b35c13fa54e25d4"
+  },
+  {
+    "plate": "s28",
+    "file": "files/s28.jpg",
+    "page": "https://openai.com/index/sora/",
+    "public_media": "https://cdn.openai.com/sora/videos/flower-blooming.mp4",
+    "prepared_frame_sha256": "e2cb714ac3eb2fbb8fc3303eb76124c0686efe98b56f6bb60c1bf11f8e881eef"
+  },
+  {
+    "plate": "s31",
+    "file": "files/s31.jpg",
+    "page": "https://openai.com/index/sora/",
+    "public_media": "https://cdn.openai.com/sora/videos/wolves.mp4",
+    "prepared_frame_sha256": "556b3aecd0251040beb31afa5449c91168c5899404c173aba3b498fe4afba72a"
+  },
+  {
+    "plate": "s4",
+    "file": "files/s4.jpg",
+    "page": "https://openai.com/index/sora/",
+    "public_media": "https://cdn.openai.com/sora/videos/big-sur.mp4",
+    "prepared_frame_sha256": "16e41ce8294c0911527c690d214ee60c705b34247905e5639a51b9c58722755c",
+    "sequence": "assets/s4-sequence.jpg",
+    "sequence_sha256": "a29abb8112f41376e7a4ba235e1ff1031bf64a4820768677d61c58725d40ac30",
+    "frames": 96,
+    "frame_rate": 24
+  },
+  {
+    "plate": "s6",
+    "file": "files/s6.jpg",
+    "page": "https://openai.com/index/sora/",
+    "public_media": "https://cdn.openai.com/sora/videos/origami-undersea.mp4",
+    "prepared_frame_sha256": "1493d6977136787528cf5f5562066286172d8120b06ff3edbb1711f51ef8951f"
+  },
+  {
+    "plate": "s7",
+    "file": "files/s7.jpg",
+    "page": "https://openai.com/index/sora/",
+    "public_media": "https://cdn.openai.com/sora/videos/victoria-crowned-pigeon.mp4",
+    "prepared_frame_sha256": "bb7ed1e670b31447b6cadb1333cabce15a7dc0eb4322b00b0431d82c3b4cf943",
+    "sequence": "assets/s7-sequence.jpg",
+    "sequence_sha256": "d0b0edd87f509fabcc07f43014139314952c9d43e50c74548e51c1f194011c37",
+    "frames": 96,
+    "frame_rate": 24
+  },
+  {
+    "plate": "s8",
+    "file": "files/s8.jpg",
+    "page": "https://openai.com/index/sora/",
+    "public_media": "https://cdn.openai.com/sora/videos/ships-in-coffee.mp4",
+    "prepared_frame_sha256": "392265c7cea4f4a9e81a96ca55e86a8e0a34990e09b1c5ac09b9402eb0ed0e0a"
+  },
+  {
+    "plate": "v0",
+    "file": "files/v0.jpg",
+    "page": "https://openai.com/index/introducing-gpt-5/",
+    "public_media": "https://images.ctfassets.net/kftzwdyauwt9/6Dgf4Pz8NYQL3AXe5Y8Cq5/cd44291eaf82ef8b98afa58a3e336e34/GPT-5_ResearchBlog_ArtCard_16x9.png",
+    "prepared_frame_sha256": "dae7192341d34280815afa6f64f66cb3ea2912e58e6b0c7557e8f8b14b56bd92"
+  },
+  {
+    "plate": "w0",
+    "file": "files/w0.jpg",
+    "page": "https://openai.com/index/whisper/",
+    "public_media": "https://images.ctfassets.net/kftzwdyauwt9/7b33cec2-6549-4c33-3264e61e732f/b877de50db423af6eefaebde60f504b6/whisper-og.jpg",
+    "prepared_frame_sha256": "1cbf6d6af67e7f931cf579edf5e3b55a8cd218cfc6cd795ec68d812e7d28e785"
+  },
+  {
+    "plate": "x0",
+    "file": "files/x0.jpg",
+    "page": "https://openai.com/index/introducing-codex/",
+    "public_media": "https://images.ctfassets.net/kftzwdyauwt9/6iFRMxhUWyxFR6zpThf2Am/1f826b5095ca8854064989ecec465049/SEO_Banner_2400x1350_04.png",
+    "prepared_frame_sha256": "5e6a39963d5c644c425863e379d71fa74426777d27983a498cd71d22b36e032a"
+  },
+  {
+    "plate": "x1",
+    "file": "files/x1.jpg",
+    "page": "https://openai.com/index/introducing-codex/",
+    "public_media": "https://images.ctfassets.net/kftzwdyauwt9/6wYGm9QST2WYLbPJl5YwZC/1e63f3bfb458ce891db4f94a52052240/Codex_Blog_Header_V5.png",
+    "prepared_frame_sha256": "3241f59fb1c5dbee9f957cbc756768dd1868aa13bc91ddea96f9a1391b7e2dbf"
+  }
+]

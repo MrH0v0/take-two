@@ -1,0 +1,30 @@
+out vec2 corner;
+out vec3 rad;
+out float soft;
+void main(){
+    float i=float(gl_InstanceID);
+    vec3 r=hash31(871.12+i*.727);
+    vec3 w=hash31(i*1.41+907.8);
+    float birth=39.28+pow(r.x,1.36)*4.68;
+    float age=max(0.,T-birth);
+    float ph=TAU*w.x+.18*age+.083*sin(2.4*age+w.z*6.);
+    float e=1.-exp(-age*.33);
+    float R=.18*r.y+(1.35+1.85*r.z)*pow(e,1.38);
+    vec2 polar=vec2(cos(ph),sin(ph));
+    float h=.48-.16*r.y+.22*w.y+.13*age+.06*sin(age*2.2+r.y*17.)+.5*e*(w.x-.5);
+    vec3 sourcePos=vec3(polar*R,h);
+    float z=Vof(sourcePos).z;
+    float vign=s(0.,.42,age)*(1.-s(3.,7.2,age))*(1.-s(48.2,49.48,T))*s(.1,.7,z);
+    float diam=.00075+.00105*w.z+.0012*pow(r.z,9.);
+    float bb=abs(coc(z))*.77;
+    float radius=diam/(2.*F*max(z,.25));
+    float W=max(.82/size.y,radius+bb);
+    float amp=sq(radius/W);
+    float twinkle=pow(.5+.5*sin(2.89*T+31.*w.x+9.9*r.y),6.);
+    rad=mix(vec3(1.,.49,.09),warm,r.y)*vign*amp*(.27+3.4*twinkle);
+    corner=(vec2(float(gl_VertexID%2),float(gl_VertexID/2))*2.-1.)*3.1;
+    vec4 clip=project(sourcePos);
+    clip.xy+=corner*W*vec2(2.*size.y/size.x,2.)*clip.w;
+    soft=bb/W;
+    gl_Position=clip;
+}
